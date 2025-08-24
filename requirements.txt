@@ -1,0 +1,12 @@
+python-dotenv
+google-genai
+requests
+pytest
+langchain-google-genai
+langchain-core
+pandas
+matplotlib
+seaborn
+numpy
+scipy
+jupyter

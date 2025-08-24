@@ -1,0 +1,21 @@
+query,category,expected_complexity
+"What is the capital of France?",factual,1
+"Explain the difference between machine learning and artificial intelligence",technical,3
+"How do I make chocolate chip cookies?",practical,2
+"Write a short story about a robot learning to love",creative,4
+"What are the pros and cons of renewable energy?",analytical,3
+"How do I fix a leaky faucet?",practical,2
+"Explain quantum computing to a 10-year-old",educational,4
+"What is the meaning of life?",philosophical,5
+"How do I calculate compound interest?",mathematical,2
+"Describe the water cycle",scientific,2
+"What should I wear to a job interview?",advice,2
+"Compare Python and JavaScript programming languages",technical,3
+"How do you say 'hello' in different languages?",cultural,1
+"Explain the causes of World War II",historical,3
+"Write a poem about autumn",creative,3
+"How do I start investing in stocks?",financial,3
+"What are the symptoms of the common cold?",medical,2
+"Explain blockchain technology and its applications",technical,4
+"How do I train a puppy?",practical,2
+"Describe the theory of relativity in simple terms",scientific,5

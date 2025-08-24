@@ -1,0 +1,4 @@
+query,category,expected_complexity
+"What is the capital of France?",factual,1
+"Explain machine learning",technical,3
+"How to make cookies?",practical,2
